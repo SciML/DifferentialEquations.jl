@@ -13,15 +13,18 @@
 
 ## v8 Update Notice
 
-DifferentialEquations.jl v8 had many breaking changes! The complete migration story is detailed in https://github.com/SciML/OrdinaryDiffEq.jl/blob/master/NEWS.md
+In v8, `using DifferentialEquations` re-exports SciMLBase and OrdinaryDiffEq.
+For stochastic equations, add and load `StochasticDiffEq`; for delay equations,
+`DelayDiffEq`; and for jump processes, `JumpProcesses`. See the
+[v8 migration table](https://github.com/SciML/OrdinaryDiffEq.jl/blob/master/NEWS.md#differentialequationsjl-v8-scope-reduction)
+for other problem classes and their solver packages.
 
 ## Introduction
 
 This is a suite for numerically solving differential equations written in Julia
 and available for use in Julia, Python, and R. The
 purpose of this package is to supply efficient Julia implementations of solvers
-for various differential equations. Equations within the realm of this package
-include:
+for various differential equations. The wider SciML solver ecosystem covers the following equation classes:
 
 - Discrete equations (function maps, discrete stochastic (Gillespie/Markov)
   simulations)
