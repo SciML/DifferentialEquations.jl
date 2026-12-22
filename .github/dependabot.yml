@@ -9,6 +9,7 @@ updates:
     directories:
       - "/"
       - "/test"
+      - "/test/qa"
     schedule:
       interval: "daily"
     groups:
