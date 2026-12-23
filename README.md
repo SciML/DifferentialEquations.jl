@@ -4,7 +4,7 @@
 [![Global Docs](https://img.shields.io/badge/docs-SciML-blue.svg)](https://docs.sciml.ai/DiffEqDocs/stable/)
 
 [![codecov](https://codecov.io/gh/SciML/DifferentialEquations.jl/branch/master/graph/badge.svg)](https://codecov.io/gh/SciML/DifferentialEquations.jl)
-[![Build Status](https://github.com/SciML/DifferentialEquations.jl/workflows/CI/badge.svg)](https://github.com/SciML/DifferentialEquations.jl/actions?query=workflow%3ACI)
+[![Build Status](https://github.com/SciML/DifferentialEquations.jl/actions/workflows/Tests.yml/badge.svg)](https://github.com/SciML/DifferentialEquations.jl/actions/workflows/Tests.yml)
 
 [![ColPrac: Contributor's Guide on Collaborative Practices for Community Packages](https://img.shields.io/badge/ColPrac-Contributor's%20Guide-blueviolet)](https://github.com/SciML/ColPrac)
 [![SciML Code Style](https://img.shields.io/static/v1?label=code%20style&message=SciML&color=9558b2&labelColor=389826)](https://github.com/SciML/SciMLStyle)
@@ -85,16 +85,16 @@ the documentation which contains the unreleased features.
 All of the algorithms are thoroughly tested to ensure accuracy via convergence
 tests. The algorithms are continuously tested to show correctness.
 IJulia tutorial notebooks
-[can be found at DiffEqTutorials.jl](https://github.com/SciML/SciMLTutorials.jl).
+[can be found at SciMLTutorials.jl](https://github.com/SciML/SciMLTutorials.jl).
 Benchmarks
-[can be found at DiffEqBenchmarks.jl](https://github.com/SciML/SciMLBenchmarks.jl).
+[can be found at SciMLBenchmarks.jl](https://github.com/SciML/SciMLBenchmarks.jl).
 If you find any equation where there seems to be an error, please open an issue.
 
 If you have any questions, or just want to chat about solvers/using the package,
 please feel free to chat in the [Zulip channel](https://julialang.zulipchat.com/#narrow/stream/279055-sciml-bridged).
 For bug reports, feature requests, etc., please submit an issue. If you're
 interested in contributing, please see the
-[Developer Documentation](https://devdocs.sciml.ai/latest/).
+[Developer Documentation](https://docs.sciml.ai/DiffEqDevDocs/stable/).
 
 ## Supporting and Citing
 
@@ -117,9 +117,9 @@ could cite our work.
 
 ## Comparison with MATLAB, R, Julia, Python, C, Mathematica, Maple, and Fortran
 
-<a href="http://www.stochasticlifestyle.com/wp-content/uploads/2019/08/de_solver_software_comparsion.pdf"><img src="http://www.stochasticlifestyle.com/wp-content/uploads/2019/08/de_solver_software_comparsion-1.png" alt="Comparison Of Differential Equation Solver Software" align="middle"/></a>
+<a href="https://www.stochasticlifestyle.com/wp-content/uploads/2019/08/de_solver_software_comparsion.pdf"><img src="https://www.stochasticlifestyle.com/wp-content/uploads/2019/08/de_solver_software_comparsion-1.png" alt="Comparison Of Differential Equation Solver Software" align="middle"/></a>
 
-[See the corresponding blog post](http://www.stochasticlifestyle.com/comparison-differential-equation-solver-suites-matlab-r-julia-python-c-fortran/)
+[See the corresponding blog post](https://www.stochasticlifestyle.com/comparison-differential-equation-solver-suites-matlab-r-julia-python-c-fortran/)
 
 ## Example Images
 
