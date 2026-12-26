@@ -2,10 +2,6 @@ using DifferentialEquations, Test
 
 @time begin
     @testset "DifferentialEquations" begin
-        @testset "Re-exports available" begin
-            @test true
-        end
-
         @testset "Basic ODE solve" begin
             f(u, p, t) = 1.01 * u
             u0 = 0.5
