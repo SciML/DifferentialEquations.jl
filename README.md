@@ -55,7 +55,7 @@ DifferentialEquations.jl integrates with the Julia package sphere with:
 - Automatic Jacobian coloring with [SparseDiffTools.jl](https://docs.sciml.ai/SparseDiffTools/stable/), allowing for fast solutions
   to problems with sparse or structured (Tridiagonal, Banded, BlockBanded, etc.) Jacobians
 - Allowing the specification of linear solvers for maximal efficiency with [LinearSolve.jl](https://docs.sciml.ai/LinearSolve/stable/)
-- Progress meter integration with the Visual Studio Code IDE for estimated time to solution
+- [Solver progress reporting](#solver-progress-in-vs-code-and-jupyter)
 - Automatic plotting of time series and phase plots
 - Built-in interpolations
 - Wraps for common C/Fortran methods like Sundials and Hairer's radau
@@ -95,6 +95,30 @@ please feel free to chat in the [Zulip channel](https://julialang.zulipchat.com/
 For bug reports, feature requests, etc., please submit an issue. If you're
 interested in contributing, please see the
 [Developer Documentation](https://docs.sciml.ai/DiffEqDevDocs/stable/).
+
+## Solver Progress in VS Code and Jupyter
+
+With `ProgressLogging` loaded, the Julia extension's integrated REPL in VS Code
+can display the progress records emitted by `solve(...; progress = true)`.
+The default IJulia logger filters out these records in Jupyter notebooks,
+including those opened in VS Code. Importing `ProgressLogging` leaves the
+notebook's logger in place.
+
+To see text progress bars in the notebook cell output, install
+[TerminalLoggers.jl](https://github.com/JuliaLogging/TerminalLoggers.jl) in the
+notebook's Julia environment and wrap the solve for your existing problem `prob`.
+
+```julia
+import Logging, TerminalLoggers
+
+sol = Logging.with_logger(TerminalLoggers.TerminalLogger(stderr)) do
+    solve(prob, Tsit5(); progress = true, progress_steps = 100)
+end
+```
+
+`progress_steps` controls how often the solver reports progress. See
+[Progress Bar Integration](https://docs.sciml.ai/DiffEqDocs/stable/features/progress_bar/)
+for more details.
 
 ## Supporting and Citing
 
